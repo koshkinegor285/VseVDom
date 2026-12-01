@@ -1,0 +1,22 @@
+[Unit]
+Description=Vsevdom Payload CMS
+After=network.target
+
+[Service]
+Type=simple
+User=vsevdom
+Group=vsevdom
+WorkingDirectory=/home/user/vse_v_dom_web/cms
+Environment=NODE_ENV=production
+Environment=NEXT_TELEMETRY_DISABLED=1
+Environment=PATH=/opt/vsevdom-node/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/opt/vsevdom-node/bin/node node_modules/next/dist/bin/next start --hostname 127.0.0.1 --port 4196
+Restart=on-failure
+RestartSec=5
+UMask=0022
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

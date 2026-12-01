@@ -31,9 +31,10 @@ const Media:CollectionConfig={
   fields:[{name:'alt',label:'Описание изображения',type:'text',required:true}],
 }
 if(!process.env.PAYLOAD_SECRET) throw new Error('Выполните npm run cms:setup для создания локальной конфигурации')
+const serverURL=new URL(process.env.CMS_PUBLIC_URL||'http://127.0.0.1:4196').origin
 export default buildConfig({
-  telemetry:false,secret:process.env.PAYLOAD_SECRET,serverURL:'http://127.0.0.1:4196',
-  cors:['http://127.0.0.1:4196'],csrf:['http://127.0.0.1:4196'],
+  telemetry:false,secret:process.env.PAYLOAD_SECRET,serverURL,
+  cors:[serverURL],csrf:[serverURL],
   admin:{user:'users',avatar:'default',importMap:{baseDir:base},meta:{titleSuffix:'— Все в дом'}},
   i18n:{fallbackLanguage:'ru',supportedLanguages:{ru,en}},
   collections:[Users,Media,Categories,Products],globals:[Home,Settings],sharp,

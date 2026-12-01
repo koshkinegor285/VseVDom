@@ -20,7 +20,7 @@ const TextBlock:Block = {slug:'text',labels:{singular:'Текстовый бло
 export const Home:GlobalConfig = {
   slug:'homepage',label:'Главная страница',
   access:{read:authenticated,update:authenticated,readVersions:authenticated},
-  admin:{group:'Сайт',preview:()=> 'http://127.0.0.1:4195/'},
+  admin:{group:'Сайт',preview:()=> process.env.SITE_PUBLIC_URL||'http://127.0.0.1:4195/'},
   versions:{drafts:true,max:30},
   hooks:{beforeValidate:[async ({data,req})=>{await ensureHomepageImages(data,req);return data}],afterChange:[async ({doc,req}) => {
     if(doc._status === 'published') await exportGlobal('homepage',doc,req)

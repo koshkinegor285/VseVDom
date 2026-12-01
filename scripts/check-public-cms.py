@@ -6,7 +6,7 @@ from pathlib import Path
 import requests
 
 parser = argparse.ArgumentParser()
-parser.add_argument('--base-url', default='http://91.199.160.72')
+parser.add_argument('--base-url', default='https://91.199.160.72')
 parser.add_argument('--credentials', default='cms/local-state.json')
 args = parser.parse_args()
 base = args.base_url.rstrip('/')
@@ -17,6 +17,10 @@ response = session.post(base + '/api/users/login', json=credentials,
                         headers={'Origin': base}, timeout=30)
 assert response.status_code == 200, f'Login failed: HTTP {response.status_code}'
 assert 'payload-token' in session.cookies, 'Login did not set the session cookie'
+if base.startswith('https://'):
+    assert session.cookies.get_dict().get('payload-token'), 'Missing HTTPS session cookie'
+    assert all(cookie.secure for cookie in session.cookies if cookie.name == 'payload-token'), (
+        'HTTPS session cookie must have the Secure attribute')
 
 for headers in ({}, {'Referer': base + '/admin/login'}):
     response = session.get(base + '/api/users/me', headers=headers, timeout=30)

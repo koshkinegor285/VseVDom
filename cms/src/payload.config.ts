@@ -10,10 +10,11 @@ import {Home,Settings} from './content'
 import {Categories,Products} from './catalog'
 import {exportCatalog} from './export-catalog'
 const base=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..')
+const serverURL=new URL(process.env.CMS_PUBLIC_URL||'http://127.0.0.1:4196').origin
 const authenticated:Access=({req})=>Boolean(req.user)
 const admin:Access=({req})=>req.user?.role==='admin'
 const Users:CollectionConfig={
-  slug:'users',labels:{singular:'Пользователь',plural:'Пользователи'},auth:true,
+  slug:'users',labels:{singular:'Пользователь',plural:'Пользователи'},auth:{cookies:{secure:serverURL.startsWith('https://')}},
   admin:{useAsTitle:'email',group:'Администрирование'},
   access:{create:admin,delete:admin,read:({req})=>req.user?.role==='admin'||(req.user?{id:{equals:req.user.id}}:false),update:({req})=>req.user?.role==='admin'||(req.user?{id:{equals:req.user.id}}:false)},
   fields:[{name:'role',label:'Роль',type:'select',required:true,defaultValue:'editor',options:[{label:'Администратор',value:'admin'},{label:'Редактор сайта',value:'editor'}],access:{create:({req})=>req.user?.role==='admin',update:({req})=>req.user?.role==='admin'}}],
@@ -31,7 +32,6 @@ const Media:CollectionConfig={
   fields:[{name:'alt',label:'Описание изображения',type:'text',required:true}],
 }
 if(!process.env.PAYLOAD_SECRET) throw new Error('Выполните npm run cms:setup для создания локальной конфигурации')
-const serverURL=new URL(process.env.CMS_PUBLIC_URL||'http://127.0.0.1:4196').origin
 export default buildConfig({
   telemetry:false,secret:process.env.PAYLOAD_SECRET,serverURL,
   cors:[serverURL],csrf:[serverURL],

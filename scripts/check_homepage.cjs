@@ -28,6 +28,10 @@ const { pathToFileURL } = require('node:url');
     }
     await page.setViewportSize({width:1440,height:1000});
     await page.screenshot({path:'screenshots/home-desktop.png',fullPage:true});
+    await page.locator('.hero-actions a[href="catalog.html"]').click();
+    await page.waitForURL('**/catalog.html');
+    await page.waitForFunction(() => document.querySelectorAll('#product-grid .catalog-product').length === 50);
+    await page.goBack();
     for (const id of ['semena','grunty','udobreniya','instrumenty','prochee']) {
       await page.locator(`#catalog a[href="catalog.html?category=${id}"]`).click();
       await page.waitForURL(`**/catalog.html?category=${id}`);

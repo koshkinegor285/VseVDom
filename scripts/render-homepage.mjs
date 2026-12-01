@@ -7,7 +7,7 @@ const lines = value => escape(value).replaceAll('\n', '<br>');
 const icon = name => `<svg class="icon" aria-hidden="true"><use href="#${name}"/></svg>`;
 const url = value => {try {const parsed = new URL(value);return ['https:','http:'].includes(parsed.protocol) ? escape(parsed.href) : '#contacts';} catch {return '#contacts';}};
 const image = (media, fallback) => media && typeof media === 'object' && media.filename ? `uploads/${encodeURIComponent(media.filename)}` : fallback;
-const catalogAction = (label, className = 'button button-light') => `<button class="${className}" type="button" data-category="all">${escape(label)}</button>`;
+const catalogAction = (label, className = 'button button-light') => `<a class="${className}" href="catalog.html">${escape(label)}</a>`;
 const mapEmbed = settings => {
   if(new URL(settings.mapUrl).hostname === '2gis.ru') return 'assets/store-map.html';
   const organization = String(settings.mapUrl || '').match(/\/org\/(?:[^/]+\/)?(\d+)/)?.[1];

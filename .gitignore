@@ -1,0 +1,10 @@
+node_modules/
+cms/node_modules/
+cms/.next/
+cms/.env
+cms/data/
+cms/local-state.json
+cms/next-env.d.ts
+cms/tsconfig.tsbuildinfo
+site/uploads/
+*.log

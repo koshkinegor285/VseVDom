@@ -1,0 +1,18 @@
+{
+  "name": "Все в дом",
+  "address": "г. Новочебоксарск, ул. Пионерская, 18/1",
+  "opening_hours": "Пн–Вс 09:00–19:00",
+  "timezone": "Europe/Moscow",
+  "opening_hours_schema": [
+    "Mo-Su 09:00-19:00"
+  ],
+  "phone": null,
+  "facts_source": "user",
+  "yandex_maps_url": "https://yandex.ru/maps/-/CXs1uOzn",
+  "yandex_maps_link_type": "organization",
+  "yandex_maps_org_url": "https://yandex.ru/maps/org/vsyo_v_dom/90899774860/",
+  "address_verified_on_map": true,
+  "address_note": "Карточка магазина подтверждена по ссылке пользователя: Пионерская улица, 18, корп. 1. Вход отдельно не проверен.",
+  "map_provider": "yandex",
+  "map_url": "https://yandex.ru/maps/org/vsyo_v_dom/90899774860/"
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Каталог товаров — Все в дом</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/catalog.css">
+  <script defer src="assets/catalog-data.js"></script><script defer src="assets/catalog-ui.js"></script><script defer src="assets/catalog-page.js"></script>
+</head>
+<body class="catalog-page">
+  <a class="skip-link" href="#products">К товарам</a>
+  <div class="catalog-topline"><div class="wrap"><span>Новочебоксарск</span><span>Товары для дома, сада и огорода</span><span>Ежедневно 09:00–19:00</span></div></div>
+  <header class="catalog-header"><div class="wrap"><a class="catalog-logo" href="index.html">Все в дом<span>Товары для сада и огорода</span></a><form id="catalog-header-search" role="search"><label class="sr" for="header-q">Поиск по каталогу</label><input id="header-q" type="search" placeholder="Поиск товаров"><button type="submit" aria-label="Найти товары">⌕</button></form><a href="index.html#contacts">Пионерская, 18/1<span class="address-caption">Найти магазин</span></a></div><nav class="wrap catalog-main-nav" aria-label="Основная навигация"><a href="catalog.html" aria-current="page">Каталог товаров</a><a href="index.html#about">О магазине</a><a href="index.html#contacts">Как добраться</a><a href="index.html#faq">Вопросы и ответы</a></nav></header>
+  <main class="wrap">
+    <div class="catalog-intro"><div><nav class="back-home" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span> / </span><span>Каталог товаров</span></nav><h1>Каталог товаров для сада и огорода</h1></div></div>
+    <p class="catalog-reference">Справочные цены на 01.12.2026 из открытых источников. Цены и наличие в магазине уточняйте отдельно.</p>
+    <div class="catalog-layout">
+      <aside class="catalog-sidebar"><form id="catalog-filters"><label for="category-filter">Категория</label><select id="category-filter"><option value="all">Все товары</option></select><label for="brand-filter">Бренд</label><select id="brand-filter"><option value="all">Все бренды</option></select><fieldset><legend>Цена, ₽</legend><div class="price-inputs"><input id="price-from" type="number" min="0" step="0.01" placeholder="От" aria-label="Цена от"><input id="price-to" type="number" min="0" step="0.01" placeholder="До" aria-label="Цена до"></div></fieldset><label for="product-sort">Сортировка</label><select id="product-sort"><option value="default">По умолчанию</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select><button type="submit" class="button filter-apply">Применить</button><button type="button" class="filter-reset" id="reset-filters">Сбросить фильтры</button></form></aside>
+      <section id="products" aria-label="Товары">
+        <div class="catalog-toolbar"><div><label for="product-search">Поиск</label><input id="product-search" type="search" placeholder="Название товара, бренд, артикул" maxlength="100"></div></div>
+        <p id="product-count" role="status" aria-live="polite"></p>
+        <div id="product-grid" class="catalog-results"></div>
+        <div id="product-empty" hidden><h2>Товары не найдены</h2><p>Измените запрос или выберите другую категорию.</p><button class="button" id="clear-filters" type="button">Сбросить фильтры</button></div>
+      </section>
+    </div>
+    <noscript>Для поиска и просмотра карточек включите JavaScript. Текстовый каталог находится в файле CATALOG.md в папке проекта.</noscript>
+  </main>
+  <footer class="catalog-page-footer"><div class="wrap">«Все в дом» · Локальный каталог · 50 товаров в 5 категориях</div></footer>
+</body>
+</html>

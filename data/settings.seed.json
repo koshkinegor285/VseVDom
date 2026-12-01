@@ -1,0 +1,43 @@
+{
+  "name": "Все в дом",
+  "brandDescription": "Товары для сада и огорода",
+  "tagline": "Для дома, сада и хорошего урожая",
+  "city": "Новочебоксарск",
+  "street": "Пионерская, 18/1",
+  "hours": "09:00–19:00",
+  "days": "Понедельник — воскресенье",
+  "shortDays": "Пн–Вс",
+  "openingHoursSchema": "Mo-Su 09:00-19:00",
+  "mapUrl": "https://yandex.ru/maps/org/vsyo_v_dom/90899774860/",
+  "phone": "",
+  "headerVisitLabel": "Найти магазин",
+  "searchPlaceholder": "Семена, грунт, удобрения…",
+  "navNote": "Покупки — в нашем магазине",
+  "navigation": [
+    {
+      "target": "catalog",
+      "label": "Каталог товаров"
+    },
+    {
+      "target": "about",
+      "label": "О магазине"
+    },
+    {
+      "target": "contacts",
+      "label": "Как добраться"
+    },
+    {
+      "target": "faq",
+      "label": "Вопросы и ответы"
+    }
+  ],
+  "footerTagline": "Для дома, сада\nи хорошего урожая.",
+  "footerCatalogTitle": "Каталог",
+  "footerStoreTitle": "Магазин",
+  "footerContactsTitle": "Приходите в гости",
+  "footerNotice": "Наличие и цены уточняйте в магазине.",
+  "catalogTitle": "Каталог «Все в дом»",
+  "catalogNotice": "Предварительная подборка. Наличие и цены уточняйте в магазине.",
+  "catalogSearchPlaceholder": "Название, бренд или назначение",
+  "catalogVisitButton": "Как добраться"
+}

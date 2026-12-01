@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300"><defs>
+<linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fdfbf4"/><stop offset="1" stop-color="#e1dbc7"/></linearGradient>
+<linearGradient id="pot" x2="1"><stop stop-color="#b55937"/><stop offset=".5" stop-color="#d88c62"/><stop offset="1" stop-color="#a95031"/></linearGradient>
+<linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#74904a"/><stop offset="1" stop-color="#354b2c"/></linearGradient>
+<linearGradient id="red" x2="1" y2="1"><stop stop-color="#dd543d"/><stop offset="1" stop-color="#a3291c"/></linearGradient>
+<linearGradient id="metal" x2="1"><stop stop-color="#aeb5af"/><stop offset=".5" stop-color="#e8ece6"/><stop offset="1" stop-color="#8d9890"/></linearGradient>
+<filter id="shadow" x="-40%" y="-30%" width="190%" height="190%"><feDropShadow dx="2" dy="7" stdDeviation="5" flood-color="#23311f" flood-opacity=".12"/></filter>
+</defs><ellipse cx="258" cy="265" rx="161" ry="12" fill="#dfe2d7"/>
+<g transform="translate(105 69) rotate(-7 83 92)" filter="url(#shadow)"><path d="M12 0h133l14 171q-75 22-159 0Z" fill="#4b6242"/><path d="M12 0h133l3 27H9Z" fill="#354a30"/><path d="M17 51h126l7 104q-65 13-141 0Z" fill="url(#paper)"/><path d="M36 72h78m-78 12h51" stroke="#7f8968" stroke-width="4"/><path d="M35 128q32-33 91-8v22H35Z" fill="#5b4636"/><g fill="#8a7152"><circle cx="66" cy="126" r="3"/><circle cx="98" cy="129" r="2"/><circle cx="80" cy="139" r="3"/></g><path d="M82 124V98m0 14c-17 0-22-9-23-18 15-1 23 5 23 18Zm0-5c0-16 9-22 22-22 0 14-8 22-22 22Z" fill="url(#leaf)" stroke="#4b623a" stroke-width="2"/></g>
+<g filter="url(#shadow)"><path d="m294 185 13 67q44 16 83 0l14-67Z" fill="url(#pot)"/><rect x="286" y="174" width="126" height="25" rx="4" fill="#c57951"/><ellipse cx="349" cy="176" rx="57" ry="9" fill="#4b3b2e"/><path d="M349 179V81m0 53q-57 7-64-47 51-5 64 47Zm1-29q1-50 47-49 5 39-47 49Zm-1 51q26-48 59-27-12 37-59 27Z" fill="url(#leaf)" stroke="#526947" stroke-width="3"/><path d="m349 134-39-29m40-1 28-29m-28 79 35-18" stroke="#a8b57c" stroke-width="1.5"/></g></svg>
